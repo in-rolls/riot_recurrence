@@ -1,0 +1,5 @@
+column,quantity,coefficient,se
+1,association,0.075,0.016
+2,first_stage,0.013,0.003
+3,recurrence,-0.094,0.201
+4,reduced_form,-0.001,0.003
