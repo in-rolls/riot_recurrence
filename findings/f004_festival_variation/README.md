@@ -19,4 +19,4 @@ Run `Rscript --vanilla findings/f004_festival_variation/check.R` with haven afte
 
 These are different partitions. A festival that occurs in different districts each year can generate substantial differences within a year even if district averages are similar. Neither partition gives 12.4%. This changes a descriptive statistic. It leaves the instrument and the fitted Table 3 coefficients unchanged.
 
-[Original review and discussion](https://github.com/in-rolls/riot_recurrence/pull/4) · [Reproduction baseline](../../README.md)
+[Original review and discussion](https://github.com/in-rolls/ethnic_violence/pull/4) · [Reproduction baseline](../../README.md)

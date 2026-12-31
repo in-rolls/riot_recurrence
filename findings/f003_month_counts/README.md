@@ -31,4 +31,4 @@ Run `./reproduction/run.sh` from the root first. This verifies and restores the 
 
 Run `Rscript --vanilla findings/f003_month_counts/check.R` using haven, data.table and fixest on the [SAGE inputs](../../reproduction/sources.sha256). [Script](check.R) and [four specifications](results/halfyear.csv). Rows 1–8 isolate the variable change. Rows 9–16 also distinguish districts using state and name. The R fits use the do-file's period boundaries and Driscoll–Kraay lags (112 for OLS and reduced form, 111 nonzero lags for IV bandwidth 112).
 
-[Original review and discussion](https://github.com/in-rolls/riot_recurrence/pull/10) · [Reproduction baseline](../../README.md)
+[Original review and discussion](https://github.com/in-rolls/ethnic_violence/pull/10) · [Reproduction baseline](../../README.md)

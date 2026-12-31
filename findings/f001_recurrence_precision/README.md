@@ -26,4 +26,4 @@ Run `Rscript --vanilla findings/f001_recurrence_precision/check.R` with haven an
 
 Additional checks from the original review use `python3 findings/f001_recurrence_precision/bounds.py` for [rounded-input bounds](results/checks.csv) and `Rscript --vanilla findings/f001_recurrence_precision/lag_checks.R` for [lag comparisons](results/panel.csv) and [benchmark tests](results/benchmarks.csv). The latter uses fixest defaults for the sensitivity grid. The inversion above consistently uses the IV adjustment.
 
-[Original review and discussion](https://github.com/in-rolls/riot_recurrence/pull/6) · [Reproduction baseline](../../README.md)
+[Original review and discussion](https://github.com/in-rolls/ethnic_violence/pull/6) · [Reproduction baseline](../../README.md)

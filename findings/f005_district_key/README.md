@@ -8,7 +8,7 @@ All four columns report 338 districts and 38,194 observations. The annual file i
 
 ## How the records combine
 
-Line 531 uses `egen id = group(dist)`. In the monthly file the only variable starting with `dist` is `district`, a name. Under Stata variable abbreviation the command groups by name. Line 537 then sums both states into one record for every half-year. Using names alone reproduces all four estimates in [the independent fits](https://github.com/in-rolls/riot_recurrence_clean/pull/7).
+Line 531 uses `egen id = group(dist)`. In the monthly file the only variable starting with `dist` is `district`, a name. Under Stata variable abbreviation the command groups by name. Line 537 then sums both states into one record for every half-year. Using names alone reproduces all four estimates in [the independent fits](https://github.com/in-rolls/riot_recurrence/pull/7).
 
 | January–June 1951 | Monthly rows | Riot months | Friday festival months |
 |---|---:|---:|---:|
@@ -30,4 +30,4 @@ Run `./reproduction/run.sh` from the root first. This verifies and restores the 
 
 Run `Rscript --vanilla findings/f005_district_key/check.R` with haven and data.table on the [SAGE inputs](../../reproduction/sources.sha256). [Script](check.R) and [paired records](results/namesake.csv) cover all 114 half-years. Pooled columns repeat on both state rows for comparison. Annual IDs are joined only for this exact name, with state included.
 
-[Original review and discussion](https://github.com/in-rolls/riot_recurrence/pull/12) · [Reproduction baseline](../../README.md)
+[Original review and discussion](https://github.com/in-rolls/ethnic_violence/pull/12) · [Reproduction baseline](../../README.md)

@@ -27,7 +27,7 @@ Dropping one outcome year at a time, keeping the original lags intact, the perio
 
 ## What survives
 
-Neither period specification distinguishes recurrence from zero. The estimates are sensitive to calendar controls, and the large positive annual estimate is particularly sensitive to inference. The last column uses the [Anderson–Rubin test of zero](https://github.com/in-rolls/riot_recurrence_clean/pull/3), equivalent here to testing the prior festival slope for current riots. No row rejects zero at 5% with either lag choice. Treat these specifications as exploratory.
+Neither period specification distinguishes recurrence from zero. The estimates are sensitive to calendar controls, and the large positive annual estimate is particularly sensitive to inference. The last column uses the [Anderson–Rubin test of zero](https://github.com/in-rolls/riot_recurrence/pull/3), equivalent here to testing the prior festival slope for current riots. No row rejects zero at 5% with either lag choice. Treat these specifications as exploratory.
 
 ## Implications
 
@@ -39,4 +39,4 @@ Run `./reproduction/run.sh` from the root first. This verifies and restores the 
 
 Run `Rscript --vanilla findings/f002_festival_calendar/check.R` with haven and fixest after restoring the [SAGE files](../../reproduction/sources.sha256). [Script](check.R) and [58 rows](results/calendar.csv). The script checks both omitted-variable identities and compares direct IV fits with ratios of slopes. IV standard errors use 54 nonzero Bartlett lags without small-sample multipliers. The tests use a normal reference with only 56 years. No source files were changed.
 
-[Original review and discussion](https://github.com/in-rolls/riot_recurrence/pull/8) · [Reproduction baseline](../../README.md)
+[Original review and discussion](https://github.com/in-rolls/ethnic_violence/pull/8) · [Reproduction baseline](../../README.md)

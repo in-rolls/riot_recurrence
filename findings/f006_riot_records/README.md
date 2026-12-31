@@ -42,4 +42,4 @@ Run `./reproduction/run.sh` from the root first. This verifies and restores the 
 
 Run `Rscript --vanilla findings/f006_riot_records/check.R` with haven, data.table and fixest on the [SAGE inputs](../../reproduction/sources.sha256). [Script](check.R) and [all 56 flagged district-years](results/reconcile.csv). Exact matching includes the state to distinguish the two Aurangabads. The script checks unique keys, complete years, festival agreement and the IV ratio identity.
 
-[Original review and discussion](https://github.com/in-rolls/riot_recurrence/pull/14) · [Reproduction baseline](../../README.md)
+[Original review and discussion](https://github.com/in-rolls/ethnic_violence/pull/14) · [Reproduction baseline](../../README.md)
