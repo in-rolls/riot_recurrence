@@ -1,0 +1,3 @@
+Source: https://journals.sagepub.com/doi/suppl/10.1177/00220027251383563/suppl_file/sj-zip-2-jcr-10.1177_00220027251383563.zip
+Local path: upstream/sage_v1/sj-zip-2-jcr-10.1177_00220027251383563.zip
+SHA-256: f9bf5dccb785fde348021648b5ad24688e56dfb26100999b04166a235c0916d5
