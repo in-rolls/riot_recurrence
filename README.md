@@ -1,5 +1,7 @@
 # Is Ethnic Violence Self-Perpetuating?
 
+[Source excerpts and implications](evidence/README.md)
+
 [Van Noort and Goyal, Journal of Conflict Resolution](https://doi.org/10.1177/00220027251383563) · [Appendix](https://journals.sagepub.com/doi/suppl/10.1177/00220027251383563/suppl_file/sj-pdf-1-jcr-10.1177_00220027251383563.pdf) · [Exhibit ledger](reproduction/exhibits.csv)
 
 **Independent R reproduction.** All eight coefficients and eight standard errors in Table 3 and Appendix Table A1 match to three decimal places. These two tables cover eight model columns. Other exhibits and the reported first-stage F statistics remain unverified here.
@@ -31,10 +33,12 @@ Only high-confidence findings enter the ranking. The first two affect the centra
 
 ## Reproduce
 
+Download the [SAGE replication ZIP](https://journals.sagepub.com/doi/suppl/10.1177/00220027251383563/suppl_file/sj-zip-2-jcr-10.1177_00220027251383563.zip) from the [article supplements](https://doi.org/10.1177/00220027251383563) and save it unopened at `upstream/sage_v1/sj-zip-2-jcr-10.1177_00220027251383563.zip`. The [source manifest](upstream/sage_v1/sj-zip-2-jcr-10.1177_00220027251383563.zip.source.txt) records the expected digest. Only the verified ZIP is extracted.
+
 Run `./reproduction/run.sh` from the root with shasum, unzip, R and the packages below. The script verifies the [SAGE ZIP and five input hashes](reproduction/sources.sha256), extracts a disposable copy to `data/derived/sage_v1/` and runs both models. It stops on disagreement at published precision. The [annual](reproduction/results/comparison.csv) and [half-year](reproduction/results/halfyear.csv) results contain full precision.
 
 Tested with R 4.6.0, haven 2.5.5, fixest 0.14.2 and data.table 1.18.4. The installed fixest emitted a build-version warning for R 4.6.1. No random draws enter the fits. The do-file uses uneven time intervals. The annual fits use 55 Driscoll–Kraay lags for the ordinary regressions and 54 nonzero Bartlett lags for IV. The corresponding half-year choices are 112 and 111. IV calculations omit finite-sample multipliers.
 
 ## Provenance
 
-The root tag `upstream_v1` preserves the original SAGE supplementary archive. The [Dataverse record](https://doi.org/10.7910/DVN/MQORJE) is a second distribution channel. We have not established byte equivalence across channels. The [earlier review](https://github.com/in-rolls/ethnic_violence) preserves the original discussions.
+The root tag `upstream_v1` records the source and checksum of the SAGE archive. The [Dataverse record](https://doi.org/10.7910/DVN/MQORJE) is a second distribution channel. We have not established byte equivalence across channels. The [earlier review](https://github.com/in-rolls/ethnic_violence) preserves the original discussions.
